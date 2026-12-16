@@ -1,0 +1,10 @@
+{
+  "name": "mock-interview-lab",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev:api": "bun run --cwd apps/api dev",
+    "db:up": "docker compose up -d",
+    "db:down": "docker compose down"
+  }
+}

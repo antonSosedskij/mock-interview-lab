@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 240" role="img" aria-label="MOSAIC — Frontend Conference">
+  <g transform="translate(24 36) scale(0.7)">
+    <g fill="#14213D">
+      <rect x="46" y="46" width="64" height="64" rx="15"/>
+      <rect x="46" y="130" width="64" height="64" rx="15"/>
+      <rect x="130" y="130" width="64" height="64" rx="15"/>
+    </g>
+    <rect x="130" y="46" width="64" height="64" rx="15" fill="#5B8DEF" transform="rotate(12 162 78)"/>
+  </g>
+  <text x="224" y="126" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="8" fill="#14213D">MOSAIC</text>
+  <text x="226" y="162" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="4.2" fill="#5B8DEF">FRONTEND CONFERENCE</text>
+</svg>

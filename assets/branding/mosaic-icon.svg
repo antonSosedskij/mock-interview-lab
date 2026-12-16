@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="MOSAIC app icon">
+  <rect width="512" height="512" rx="112" fill="#14213D"/>
+  <g transform="translate(106 106) scale(1.25)">
+    <g fill="#F7F3EC">
+      <rect x="46" y="46" width="64" height="64" rx="15"/>
+      <rect x="46" y="130" width="64" height="64" rx="15"/>
+      <rect x="130" y="130" width="64" height="64" rx="15"/>
+    </g>
+    <rect x="130" y="46" width="64" height="64" rx="15" fill="#5B8DEF" transform="rotate(12 162 78)"/>
+  </g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="MOSAIC symbol">
+  <g fill="#14213D">
+    <rect x="46" y="46" width="64" height="64" rx="15"/>
+    <rect x="46" y="130" width="64" height="64" rx="15"/>
+    <rect x="130" y="130" width="64" height="64" rx="15"/>
+  </g>
+  <rect x="130" y="46" width="64" height="64" rx="15" fill="#5B8DEF" transform="rotate(12 162 78)"/>
+</svg>
