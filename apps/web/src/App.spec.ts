@@ -10,6 +10,12 @@ describe("App: главный компонент", () => {
   it("Показывает заголовок приложения", () => {
     const header = app.find("h1");
 
-    expect(header.text()).toBe("Mock Interview Lab");
+    expect(header.text()).toBe("К собеседованиюготовятся заранее.");
+  });
+
+  it("Показывает шаги и неактивные кнопки будущих функций", () => {
+    expect(app.findAll(".step")).toHaveLength(3);
+    expect(app.findAll("button")).toHaveLength(3);
+    expect(app.findAll("button").every((button) => button.attributes("disabled") !== undefined)).toBe(true);
   });
 });
