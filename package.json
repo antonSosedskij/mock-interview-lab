@@ -4,7 +4,15 @@
   "workspaces": ["apps/*", "packages/*"],
   "scripts": {
     "dev:api": "bun run --cwd apps/api dev",
+    "dev:web": "bun run --cwd apps/web dev",
     "db:up": "docker compose up -d",
-    "db:down": "docker compose down"
+    "db:down": "docker compose down",
+    "test:api": "bun run --cwd apps/api test",
+    "test:web": "bun run --cwd apps/web test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
   }
 }
