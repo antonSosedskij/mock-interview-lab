@@ -3,17 +3,11 @@ import { HealthController } from "./health.controller";
 import { AuthModule } from "./auth/auth.module";
 import { APP_GUARD } from "@nestjs/core";
 import { OriginGuard } from "./security/origin.guard";
-
-const APPLICATION_PROVIDERS: Provider[] = [
-  {
-    provide: APP_GUARD,
-    useClass: OriginGuard
-  }
-];
+import { APPLICATION_PROVIDERS, APPLLICATION_IMPORTS } from "./app.meta";
 
 @Module({
   controllers: [HealthController],
-  imports: [AuthModule],
+  imports: APPLLICATION_IMPORTS,
   providers: APPLICATION_PROVIDERS
 })
 export class AppModule {}

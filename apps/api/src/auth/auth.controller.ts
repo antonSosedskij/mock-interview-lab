@@ -4,20 +4,24 @@ import {
   NotImplementedException,
   Post,
   Res,
+  UseGuards,
 } from "@nestjs/common";
 import { RegisterValidationPipe } from "./pipes/register-validation.pipe";
 import { type Register } from "@mil/shared";
 import { ApiBody } from "@nestjs/swagger";
 import { AuthService } from "./services/auth.service";
-import { registerBodyDocs } from "./docs/register.swagger";
+import { registerBodyDocs, RegisterResponsesDocs } from "./docs/register.swagger";
 import type { Response } from "express";
+import { ThrottlerGuard } from "@nestjs/throttler";
 
 @Controller("auth")
 export class AuthController {
   constructor(private authService: AuthService) {}
 
   @Post("register")
+  @UseGuards(ThrottlerGuard)
   @ApiBody(registerBodyDocs)
+  @RegisterResponsesDocs()
   async register(
     @Body(RegisterValidationPipe) payload: Register,
     @Res({ passthrough: true }) response: Response,
