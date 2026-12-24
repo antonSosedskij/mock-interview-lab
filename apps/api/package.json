@@ -3,7 +3,7 @@
   "version": "0.0.1",
   "type": "module",
   "scripts": {
-    "dev": "bun --watch src/main.ts",
+    "dev": "NODE_ENV=development bun --watch src/main.ts",
     "start": "bun src/main.ts",
     "typecheck": "tsc --noEmit",
     "db:migrate": "prisma migrate dev",
@@ -11,12 +11,13 @@
     "test": "jest"
   },
   "dependencies": {
-    "@prisma/adapter-pg": "^7.10.1",
-    "@prisma/client": "7",
+    "@mil/shared": "workspace:*",
     "@nestjs/common": "^11.0.0",
     "@nestjs/core": "^11.0.0",
     "@nestjs/platform-express": "^11.0.0",
     "@nestjs/swagger": "^11.0.0",
+    "@prisma/adapter-pg": "^7.10.1",
+    "@prisma/client": "7",
     "dotenv": "^18.0.10",
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.2"
@@ -26,6 +27,7 @@
     "@swc/core": "^1.16.31",
     "@swc/jest": "^0.2.39",
     "@types/bun": "^1.4.5",
+    "@types/express": "^5",
     "jest": "^30.5.2",
     "prisma": "7",
     "typescript": "^7.0.2"

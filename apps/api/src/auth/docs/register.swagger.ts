@@ -1,0 +1,17 @@
+export const registerBodyDocs = {
+  schema: {
+    type: "object",
+    required: ["email", "password"],
+    properties: {
+      email: {
+        type: "string",
+        format: "email",
+      },
+      password: {
+        type: "string",
+        format: "password",
+        minLength: 12,
+      },
+    },
+  },
+};

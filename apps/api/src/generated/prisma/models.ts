@@ -8,8 +8,9 @@
  *
  * 🟢 You can import this file directly.
  */
-export type * from './models/User.ts'
-export type * from './models/Session.ts'
-export type * from './models/Message.ts'
-export type * from './models/Evaluation.ts'
-export type * from './commonInputTypes.ts'
+export type * from './models/User'
+export type * from './models/Session'
+export type * from './models/Message'
+export type * from './models/Evaluation'
+export type * from './models/AuthSession'
+export type * from './commonInputTypes'

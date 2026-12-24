@@ -24,6 +24,7 @@ model User {
   passwordHash String
   createdAt    DateTime  @default(now())
   sessions     Session[]
+  authSessions AuthSession[]
 }
 
 model Session {
@@ -55,4 +56,13 @@ model Evaluation {
   scores    Json
   summary   String
   createdAt DateTime @default(now())
+}
+
+model AuthSession {
+  id        String    @id @default(cuid())
+  userId    String
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  tokenHash String    @unique
+  expiresAt DateTime
+  createdAt DateTime  @default(now())
 }
